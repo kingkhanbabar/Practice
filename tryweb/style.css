@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #548687;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Start Screen */
+.start-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: #548687;
+  padding: 1rem;
+}
+
+.start-container h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.start-container input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  width: 250px;
+  border: none;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+#start-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.25rem;
+  background-color: black;
+  color: white;
+  border-radius: 1.5rem;
+  border: none;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.3s;
+}
+
+#start-btn:hover {
+  background-color: #333;
+}
+
+/* Game Board */
+.container {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  width: 90vmin;
+  max-width: 400px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2vmin;
+}
+
+.box {
+  aspect-ratio: 1 / 1;
+  border-radius: 1rem;
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.4);
+  font-size: 8vmin;
+  color: red;
+  background: white;
+  border: none;
+  cursor: pointer;
+}
+
+#reset-btn,
+#new-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.25rem;
+  background-color: black;
+  color: white;
+  border-radius: 1.5rem;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+#msg {
+  color: aquamarine;
+  font-size: 6vmin;
+  text-align: center;
+}
+
+.msg-container {
+  height: 80vmin;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.hide {
+  display: none;
+}
